@@ -1,5 +1,3 @@
-# FAQ
-
 ### Does this library provide access to all features of the app?
 
 This API doesn’t provide access to all features of the app. However, we’ll continue to work on adding new features in coming months, if you have a suggestion what you would like to have in the API feel free to contact us via email mobile-sdk@plug.dj.
