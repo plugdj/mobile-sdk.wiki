@@ -1,5 +1,3 @@
-# Getting Started
-
 We expect you to have basic knowledge of Java language and Android SDK as this documentation won’t cover any of these.
 The Javadoc website for the library is available here: (link)
 
