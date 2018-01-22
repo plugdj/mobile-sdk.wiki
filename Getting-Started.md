@@ -2,7 +2,7 @@ We expect you to have basic knowledge of Java language and Android SDK as this d
 The Javadoc website for the library is available here: [https://plugdj.github.io/mobile-sdk/javadocs/](https://plugdj.github.io/mobile-sdk/javadocs/)
 
 ## Getting the library
-At first, you need to download the library which you can download from here: (link)
+At first, you need to download the library which you can download from here: [https://github.com/plugdj/mobile-sdk/releases](https://github.com/plugdj/mobile-sdk/releases)
 
 Creating project
 Open Android Studio and create a new project just like you'd create a typical Android application. The only difference is that your application package must look like ‘dj.plug.plugin.<your_nickname>.<extension_name>’ or ‘dj.plug.plugin.<extension_name>’ otherwise, your extension won’t be recognised.
