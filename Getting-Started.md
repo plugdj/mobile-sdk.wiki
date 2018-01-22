@@ -27,12 +27,12 @@ It’s a time to create your main class which must extend PDJExtension, or it wo
 
 Now you need to edit AndroidManifest of your application and add a few metadata required by the app such us:
 
-<meta-data android:name=“pdjExtensionName” android:value=“YOUR_EXTENSION_NAME“ />
-<meta-data android:name=“pdjExtensionClass” android:value=“YOUR_PACKAGE.NAME_OF_YOUR_MAIN_CLASS“ />
-<meta-data android:name=“pdjExtensionAuthors” android:value=“AUTHOR1, AUTHOR2“ />
-<meta-data android:name=“pdjExtensionDescription” android:value=“BRIEF_DESCRIPTION_OF_YOUR_EXTENSION“ />
-<meta-data android:name=“pdjExtensionVersion” android:value=“VERSION_OF_YOUR_EXTENSION“ />
-<meta-data android:name=“pdjExtensionLink” android:value=“LINK_TO_YOUR_WEBSITE_OR_GITHUB“ />
+`<meta-data android:name=“pdjExtensionName” android:value=“YOUR_EXTENSION_NAME“ />`
+`<meta-data android:name=“pdjExtensionClass” android:value=“YOUR_PACKAGE.NAME_OF_YOUR_MAIN_CLASS“ />`
+`<meta-data android:name=“pdjExtensionAuthors” android:value=“AUTHOR1, AUTHOR2“ />`
+`<meta-data android:name=“pdjExtensionDescription” android:value=“BRIEF_DESCRIPTION_OF_YOUR_EXTENSION“ />`
+`<meta-data android:name=“pdjExtensionVersion” android:value=“VERSION_OF_YOUR_EXTENSION“ />`
+`<meta-data android:name=“pdjExtensionLink” android:value=“LINK_TO_YOUR_WEBSITE_OR_GITHUB“ />`
 
 (picture or example)
 
