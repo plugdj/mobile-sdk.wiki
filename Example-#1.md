@@ -1,5 +1,7 @@
 If you still don't know how to create your extension for plug.dj here is an example:
 
+[Source Code](https://github.com/plugdj/mobile-sdk/tree/master/examples/mobilesdkexample1)
+
 ## Step 1
  - Name your application however you want, in my case I named it mobile-sdk-example1.
  - Change your package name so it starts with `dj.plug.plugin.<your_name>.<extension_name>`.
